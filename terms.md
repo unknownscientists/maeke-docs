@@ -17,5 +17,4 @@ The services are provided "as is" without warranties of any kind. We are not lia
 ## Contact Information
 For legal notices or questions regarding these Terms:
 * **Email:** info@unknownscientists.com
-* **Address:** 7 Hex, Queensdale, Harare
-* **Phone:** +263 774 206250
+
